@@ -4,6 +4,15 @@
 
 ## Model development
 
+### Iterative design workflow
+
+1. Start with the simplest useful shape. Ask only for information needed for the next design decision. Identify provisional dimensions and assumptions.
+2. Edit the actual `.scad` files in small, focused steps. Keep the main file path stable so an open OpenSCAD window can reload changes.
+3. After each design change, refresh the OpenSCAD preview (F5) or generate a preview image from the updated source. Inspect it and fix errors before review. If previewing is blocked, report the blocker and identify what remains unverified.
+4. Show the current preview in the conversation when possible. Keep the camera and scale consistent for comparisons. Add detail, section or assembly views when they clarify the decision. Keep temporary previews out of public history.
+5. Summarize what changed and ask for focused feedback. Pause for the user's response before the next design change unless they request autonomous iteration. Repeat steps 2–5 until the user is satisfied.
+6. Once the design is accepted, proceed to full rendering, export and verification. Use a full render earlier when a preview leaves geometry uncertain. Keep design acceptance separate from physical testing and publication approval.
+
 ### Project structure and portability
 
 - Preserve existing layouts and stable folder names. Keep editable files in `source/` and printable STL exports in `models/`. Identify the main `.scad` file and each printable part in the model README.
